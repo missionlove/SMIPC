@@ -87,7 +87,7 @@ SMIPC.Benchmark.exe <rounds> <payload_bytes> [batch_size] [threads]
 - 批处理：`30000 64 8 1`
 - 多线程：`50000 64 1 4`
 
-### 2) 测试环境信息模板（必填）
+### 2) 测试环境信息模板
 
 ```text
 [Hardware]
@@ -119,7 +119,7 @@ Batch/Threads   : <exact args>
 Run Count       : <e.g. 3 runs, take median>
 ```
 
-### 3) 结果上报模板（建议）
+### 3) 结果上报模板
 
 ```text
 Case: rounds=50000 payload=64 batch=1 threads=1
@@ -130,7 +130,7 @@ Median: qps=..., throughput=...MB/s, avg=...us, p50=...us, p90=...us, p99=...us
 Notes: <异常说明，如后台任务、温控降频、首次冷启动等>
 ```
 
-### 4) 一致性规则（建议）
+### 4) 一致性规则
 
 - 提交前至少连续运行 3 次，使用中位数作为最终结果。
 - 测试期间关闭明显干扰负载（大文件拷贝、杀毒全盘扫描、大型下载等）。
